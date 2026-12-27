@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.18)
+project(POS LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+include_directories(src)
+add_executable(POS src/main.cpp)
+enable_testing()
+add_executable(tests tests/tests.cpp)
+add_test(NAME tests COMMAND tests)
